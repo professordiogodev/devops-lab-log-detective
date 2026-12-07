@@ -28,6 +28,8 @@ Fork this repository, clone your fork, and run:
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 You get `data/access.log`. Every line looks like this:
 
 ```text
